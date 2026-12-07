@@ -75,13 +75,6 @@ More work, case studies and my resume: **[t39k0x.com](https://t39k0x.com)** · �
   <img src="https://img.shields.io/badge/TOTP_2FA-173c69?style=flat-square" alt="TOTP 2FA">
 </p>
 
-## 🐍 Activity · Активность
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/t39k0x/t39k0x/output/snake-dark.svg">
-  <img src="https://raw.githubusercontent.com/t39k0x/t39k0x/output/snake-light.svg" alt="Contribution snake" width="100%">
-</picture>
-
 ## 📫 Contact · Связь
 
 <p>
