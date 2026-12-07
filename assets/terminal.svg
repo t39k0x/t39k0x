@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="300" viewBox="0 0 880 300" role="img" aria-label="A bot at work in a terminal">
+  <defs>
+    <style>
+      .m{font-family:'Cascadia Code','SFMono-Regular',Consolas,'Liberation Mono',monospace;font-size:15px}
+      .l{opacity:0;animation:show 12s infinite}
+      @keyframes show{0%{opacity:0}2%{opacity:1}92%{opacity:1}97%{opacity:0}100%{opacity:0}}
+      @keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+      .c{animation:blink 1s steps(1) infinite}
+      @keyframes bar{0%{width:0}10%{width:0}60%{width:300px}100%{width:300px}}
+      .bar{animation:bar 12s ease-out infinite}
+    </style>
+    <clipPath id="w"><rect width="880" height="300" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#w)">
+    <rect width="880" height="300" fill="#0d1117"/>
+    <rect width="880" height="38" fill="#161b22"/>
+    <circle cx="22" cy="19" r="6.5" fill="#ff5f57"/><circle cx="44" cy="19" r="6.5" fill="#febc2e"/><circle cx="66" cy="19" r="6.5" fill="#28c840"/>
+    <text x="440" y="24" text-anchor="middle" class="m" font-size="13" fill="#8b949e">t39k0x@portugal: ~/bots</text>
+
+    <text x="24" y="72" class="m l" style="animation-delay:0s" fill="#e6edf3"><tspan fill="#3fb950">➜</tspan> <tspan fill="#58a6ff">~/bots</tspan> python bot.py --watch</text>
+    <text x="24" y="100" class="m l" style="animation-delay:.8s" fill="#8b949e">[09:00:01] starting scraper · 12 sources · proxies ok</text>
+    <text x="24" y="126" class="m l" style="animation-delay:1.6s" fill="#e6edf3">[09:00:04] <tspan fill="#3fb950">✓</tspan> parsed 1 284 items in 2.7s</text>
+    <text x="24" y="152" class="m l" style="animation-delay:2.4s" fill="#e6edf3">[09:00:05] <tspan fill="#d29922">⚡</tspan> 3 changes found, sending alerts to Telegram</text>
+    <text x="24" y="178" class="m l" style="animation-delay:3.2s" fill="#e6edf3">[09:00:06] <tspan fill="#3fb950">✓</tspan> done · next run in 5m · coffee time ☕</text>
+
+    <g class="l" style="animation-delay:1.2s">
+      <rect x="24" y="200" width="300" height="10" rx="5" fill="#21262d"/>
+      <rect class="bar" x="24" y="200" height="10" rx="5" fill="#f2a93b"/>
+    </g>
+
+    <text x="24" y="250" class="m l" style="animation-delay:4.2s" fill="#e6edf3"><tspan fill="#3fb950">➜</tspan> <tspan fill="#58a6ff">~/bots</tspan> <tspan fill="#8b949e"># if you do it twice, automate it</tspan></text>
+    <text x="24" y="278" class="m l" style="animation-delay:5s" fill="#e6edf3"><tspan fill="#3fb950">➜</tspan> <tspan fill="#58a6ff">~/bots</tspan> <tspan class="c" fill="#f2a93b">▍</tspan></text>
+  </g>
+</svg>
