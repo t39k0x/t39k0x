@@ -1,12 +1,12 @@
 <p align="center">
-  <a href="https://t39k0x.com"><img src="assets/banner.svg" alt="t39k0x — developer, Portugal" width="100%"></a>
+  <a href="https://t39k0x.com"><img src="assets/banner.svg" alt="t39k0x — developer, Russia" width="100%"></a>
 </p>
 
 <p align="center">
   <a href="https://t39k0x.com"><img src="https://img.shields.io/badge/t39k0x.com-portfolio-2f6fb8?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=173c69" alt="t39k0x.com"></a>
   <a href="mailto:support@t39k0x.com"><img src="https://img.shields.io/badge/Email-support@t39k0x.com-c77d0a?style=for-the-badge&logo=maildotru&logoColor=white&labelColor=173c69" alt="Email"></a>
   <a href="https://t.me/t39k0x"><img src="https://img.shields.io/badge/Telegram-@t39k0x-26A5E4?style=for-the-badge&logo=telegram&logoColor=white&labelColor=173c69" alt="Telegram @t39k0x"></a>
-  <img src="https://img.shields.io/badge/📍_Portugal-046A38?style=for-the-badge" alt="Portugal">
+  <img src="https://img.shields.io/badge/📍_Russia-0039A6?style=for-the-badge" alt="Russia">
   <img src="https://komarev.com/ghpvc/?username=t39k0x&style=for-the-badge&color=f2a93b&label=profile+views" alt="Profile views">
 </p>
 
@@ -19,7 +19,7 @@
 ```rust
 let me = Developer {
     handle:   "t39k0x",
-    based_in: "Portugal 🇵🇹",
+    based_in: "Russia 🇷🇺",
     speaks:   ["PHP", "Python", "Rust", "HTML", "CSS"],
     builds:   ["mobile apps", "web services", "bots"],
     into:     ["web scraping", "automation", "vibe coding", "security"],
@@ -81,7 +81,7 @@ More work, case studies and my resume: **[t39k0x.com](https://t39k0x.com)** · �
   <a href="https://t.me/t39k0x">✈️ Telegram @t39k0x</a> ·
   <a href="mailto:support@t39k0x.com">📧 support@t39k0x.com</a> ·
   <a href="https://t39k0x.com">🌐 t39k0x.com</a> ·
-  📍 Portugal
+  📍 Russia
 </p>
 
 <p align="center">
